@@ -1,0 +1,41 @@
+body {
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;  
+    align-items: center;      
+    min-height: 100vh;        
+    background-color: #111;   
+    color: #fff;              
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;       
+}
+
+header h1 {
+    margin-bottom: 20px;
+    color: #ffcc00;
+    font-size: 2em;
+    text-shadow: 0 0 8px #536509;
+}
+
+.Theater {
+    margin-bottom: 40px;
+}
+
+video {
+    width: 500px;
+    max-width: 90%;           
+    border-radius: 10px;
+    box-shadow: 0 0 20px #9d8110;
+}
+
+button {
+    padding: 10px 20px;
+    border: 2px solid #ffcc00;
+    border-radius: 8px;
+    background-color: #000;
+    color: #ffcc00;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
